@@ -1,0 +1,37 @@
+name: Kiểm thử
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:        # chạy tay thì tải thêm dữ liệu MIMIC-IV Demo và chạy cả phần đối chiếu với tệp gốc
+
+jobs:
+  kiem-thu:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      DW_DSN: host=localhost port=5432 dbname=kho_noi_tru user=postgres password=postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-mo-rong.txt
+      - name: Tải dữ liệu
+        if: github.event_name == 'workflow_dispatch'
+        run: python -m etl tai
+      - run: pytest -q -rs
+      - name: Chạy lại notebook, số liệu phải giữ nguyên
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python -m etl xay
+          jupyter nbconvert --to notebook --execute --output /tmp/chay_lai.ipynb phan_tich/phan_tich_noi_tru.ipynb
+          git diff --exit-code ket_qua/chi_so.json
