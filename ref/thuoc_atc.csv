@@ -1,0 +1,599 @@
+drug_std,hoat_chat,atc_code,la_dung_moi
+*nf* ertapenem sodium,ertapenem,J01DH03,f
+0.45% sodium chloride,natri clorid,B05XA03,f
+0.83% sodium chloride,natri clorid khí dung,V07AB,t
+0.9% nacl (excel/viaflo bag),natri clorid,B05XA03,f
+0.9% sodium chloride,natri clorid,B05XA03,f
+0.9% sodium chloride (mini bag plus),natri clorid,B05XA03,f
+23.4% sodium chloride,natri clorid,B05XA03,f
+5% dextrose,glucose,B05BA03,f
+5% dextrose (excel bag),glucose,B05BA03,f
+acetaminophen,paracetamol,N02BE01,f
+acetaminophen (liquid),paracetamol,N02BE01,f
+acetaminophen iv,paracetamol,N02BE01,f
+acetaminophen w/codeine,codein + paracetamol,N02AJ06,f
+acetaminophen-caff-butalbital,paracetamol phối hợp,N02BE51,f
+acetazolamide,acetazolamid,S01EC01,f
+acetazolamide sodium,acetazolamid,S01EC01,f
+acetylcysteine (iv),acetylcystein (giải độc),V03AB23,f
+acetylcysteine 20%,acetylcystein,R05CB01,f
+acyclovir,aciclovir,J05AB01,f
+adde,"dung môi, dụng cụ",V07AB,t
+albumin 25%,albumin,B05AA01,f
+albumin 25% (12.5g / 50ml),albumin,B05AA01,f
+albumin 5%,albumin,B05AA01,f
+albumin 5% (12.5g / 250ml),albumin,B05AA01,f
+albumin 5% (25g / 500ml),albumin,B05AA01,f
+albuterol 0.083% neb soln,salbutamol,R03AC02,f
+albuterol inhaler,salbutamol,R03AC02,f
+albuterol-ipratropium,salbutamol + ipratropium,R03AL02,f
+allopurinol,allopurinol,M04AA01,f
+alprazolam,alprazolam,N05BA12,f
+alteplase,alteplase,B01AD02,f
+alteplase (catheter clearance),alteplase (thông catheter),B01AD02,t
+aluminum hydroxide suspension,nhôm hydroxyd,A02AB01,f
+aluminum-magnesium hydrox.-simethicone,antacid + simethicone,A02AF02,f
+amantadine,amantadin,N04BB01,f
+ambisome,amphotericin B,J02AA01,f
+amino acids 4.25%-dextrose 5%,acid amin + glucose,B05BA10,f
+amino acids 5%-dextrose 15%,acid amin + glucose,B05BA10,f
+aminocaproic acid,acid aminocaproic,B02AA01,f
+amiodarone,amiodaron,C01BD01,f
+amitriptyline,amitriptylin,N06AA09,f
+amlodipine,amlodipin,C08CA01,f
+amoxicillin,amoxicillin,J01CA04,f
+amoxicillin-clavulanic acid,amoxicillin + clavulanat,J01CR02,f
+ampicillin sodium,ampicillin,J01CA01,f
+ampicillin-sulbactam,ampicillin + sulbactam,J01CR01,f
+androgel,testosteron,G03BA03,f
+apixaban,apixaban,B01AF02,f
+aquaphor ointment,làm mềm da,D02AX,f
+artificial tear ointment,nước mắt nhân tạo,S01XA20,f
+artificial tears,nước mắt nhân tạo,S01XA20,f
+artificial tears preserv. free,nước mắt nhân tạo,S01XA20,f
+ascorbic acid,acid ascorbic,A11GA01,f
+aspirin,aspirin,B01AC06,f
+aspirin (buffered),aspirin,B01AC06,f
+aspirin 81 mg,aspirin,B01AC06,f
+aspirin ec,aspirin,B01AC06,f
+atenolol,atenolol,C07AB03,f
+atorvastatin,atorvastatin,C10AA05,f
+atropine sulfate,atropin,A03BA01,f
+atropine sulfate 1%,atropin (mắt),S01FA01,f
+avapro,irbesartan,C09CA04,f
+azithromycin,azithromycin,J01FA10,f
+aztreonam,aztreonam,J01DF01,f
+baclofen,baclofen,M03BX01,f
+bag,"dung môi, dụng cụ",V07AB,t
+belladonna & opium (16.2/30mg),belladonna + opium,A03BA04,f
+bengay cream,xoa bóp salicylat,M02AC,f
+benzonatate,benzonatat,R05DB01,f
+benztropine mesylate,benzatropin,N04AC01,f
+bisacodyl,bisacodyl,A06AB02,f
+blue cadd cassette,"dung môi, dụng cụ",V07AB,t
+brimonidine,brimonidin,S01EA05,f
+brimonidine tartrate 0.15% ophth.,brimonidin,S01EA05,f
+bumetanide,bumetanid,C03CA02,f
+bupivacaine 0.1%,bupivacain,N01BB01,f
+bupropion,bupropion,N06AX12,f
+bupropion (sustained release),bupropion,N06AX12,f
+bupropion xl (once daily),bupropion,N06AX12,f
+buspirone,buspiron,N05BE01,f
+busulfan,busulfan,L01AB01,f
+calcitonin salmon,calcitonin,H05BA01,f
+calcitriol,calcitriol,A11CC04,f
+calcium acetate,calci acetat,V03AE07,f
+calcium carbonate,calci carbonat,A12AA04,f
+calcium chloride,calci clorid,A12AA07,f
+calcium gluconate,calci gluconat,A12AA03,f
+calcium gluconate sliding scale (critical care-ionized calcium),calci gluconat,A12AA03,f
+caphosol,dung dịch súc miệng,A01AD11,f
+capsaicin 0.025%,capsaicin (bôi),M02AB01,f
+captopril,captopril,C09AA01,f
+carbamazepine,carbamazepin,N03AF01,f
+carbamide peroxide 6.5%,thuốc nhỏ tai,S02DC,f
+carboplatin,carboplatin,L01XA02,f
+carvedilol,carvedilol,C07AG02,f
+cefazolin,cefazolin,J01DB04,f
+cefepime,cefepim,J01DE01,f
+cefpodoxime proxetil,cefpodoxim,J01DD13,f
+ceftazidime,ceftazidim,J01DD02,f
+ceftriaxone,ceftriaxon,J01DD04,f
+cepacol (menthol),sát khuẩn họng,R02AA19,f
+cepacol (sore throat lozenge),sát khuẩn họng,R02AA19,f
+cepastat (phenol) lozenge,sát khuẩn họng,R02AA19,f
+cephalexin,cefalexin,J01DB01,f
+cetirizine,cetirizin,R06AE07,f
+chloraseptic throat spray,sát khuẩn họng,R02AA19,f
+chlorhexidine gluconate 0.12% oral rinse,chlorhexidine,A01AB03,f
+chlorothiazide sodium,clorothiazid,C03AA04,f
+chlorpheniramine maleate,clorphenamin,R06AB04,f
+chlorthalidone,clortalidon,C03BA04,f
+cinacalcet,cinacalcet,H05BX01,f
+ciprofloxacin 0.3% ophth soln,ciprofloxacin (mắt),S01AE03,f
+ciprofloxacin hcl,ciprofloxacin,J01MA02,f
+ciprofloxacin iv,ciprofloxacin,J01MA02,f
+cisatracurium besylate,cisatracurium,M03AC11,f
+citalopram,citalopram,N06AB04,f
+citrate dextrose 3% (acd-a) crrt,natri citrat,B05CB02,f
+clarithromycin,clarithromycin,J01FA09,f
+clevidipine,clevidipin,C08CA16,f
+click change <--- to choose a base solution,"dung môi, dụng cụ",V07AB,t
+clindamycin,clindamycin,J01FF01,f
+clobetasol propionate 0.05% cream,clobetasol (bôi),D07AD01,f
+clobetasol propionate 0.05% ointment,clobetasol (bôi),D07AD01,f
+clonazepam,clonazepam,N03AE01,f
+clonidine,clonidin,C02AC01,f
+clonidine patch 0.2 mg/24 hr,clonidin,C02AC01,f
+clonidine patch 0.3 mg/24 hr,clonidin,C02AC01,f
+clopidogrel,clopidogrel,B01AC04,f
+clotrimazole,clotrimazol (bôi),D01AC01,f
+clotrimazole cream,clotrimazol (bôi),D01AC01,f
+colchicine,colchicin,M04AC01,f
+collagenase ointment,collagenase,D03BA02,f
+cosyntropin,tetracosactid,H01AA02,f
+cyanocobalamin,cyanocobalamin,B03BA01,f
+cyclobenzaprine,cyclobenzaprin,M03BX08,f
+cytarabine,cytarabin,L01BC01,f
+d10w,glucose,B05BA03,f
+d5 1/2ns,điện giải + glucose,B05BB02,f
+d5 1/4ns,điện giải + glucose,B05BB02,f
+d5lr,điện giải + glucose,B05BB02,f
+d5ns,điện giải + glucose,B05BB02,f
+d5w,glucose,B05BA03,f
+dabigatran etexilate,dabigatran,B01AE07,f
+daptomycin,daptomycin,J01XX09,f
+darunavir,darunavir,J05AE10,f
+daunorubicin,daunorubicin,L01DB02,f
+decitabine,decitabin,L01BC08,f
+desmopressin acetate,desmopressin,H01BA02,f
+dexamethasone,dexamethason,H02AB02,f
+dexamethasone ophthalmic soln 0.1%,dexamethason (mắt),S01BA01,f
+dexamethasone ophthalmic susp 0.1%,dexamethason (mắt),S01BA01,f
+dexamethasone sod phosphate,dexamethason,H02AB02,f
+dexmedetomidine,dexmedetomidin,N05CM18,f
+dextran 40 10% in ns,dextran,B05AA05,f
+dextromethorphan-guaifenesin (sugar free),giảm ho + long đờm,R05FA02,f
+dextrose 5%,glucose,B05BA03,f
+dextrose 50%,glucose,B05BA03,f
+diazepam,diazepam,N05BA01,f
+diazepam - ciwa protocol,diazepam,N05BA01,f
+digox,digoxin,C01AA05,f
+digoxin,digoxin,C01AA05,f
+diltiazem,diltiazem,C08DB01,f
+diltiazem extended-release,diltiazem,C08DB01,f
+diphenhydramine,diphenhydramin,R06AA02,f
+divalproex (delayed release),acid valproic,N03AG01,f
+divalproex (extended release),acid valproic,N03AG01,f
+divalproex sod. sprinkles,acid valproic,N03AG01,f
+dobutamine,dobutamin,C01CA07,f
+docusate,docusate,A06AA02,f
+docusate sodium,docusate,A06AA02,f
+docusate sodium (liquid),docusate,A06AA02,f
+dofetilide,dofetilide,C01BD04,f
+donepezil,donepezil,N06DA02,f
+dopamine,dopamin,C01CA04,f
+dorzolamide 2% ophth. soln.,dorzolamid,S01EC03,f
+dorzolamide 2%/timolol 0.5% ophth.,timolol phối hợp,S01ED51,f
+doxazosin,doxazosin,C02CA04,f
+doxercalciferol,doxercalciferol,H05BX03,f
+doxycycline hyclate,doxycyclin,J01AA02,f
+dronabinol,dronabinol,A04AD10,f
+duloxetine,duloxetin,N06AX21,f
+emtricitabine-tenofovir (truvada),tenofovir + emtricitabin,J05AR03,f
+enalapril maleate,enalapril,C09AA02,f
+enalaprilat,enalapril,C09AA02,f
+enoxaparin sodium,enoxaparin,B01AB05,f
+epinephrine,epinephrin,C01CA24,f
+epinephrine 1:1000,epinephrin,C01CA24,f
+epoetin alfa,epoetin,B03XA01,f
+erythromycin,erythromycin,J01FA01,f
+erythromycin 0.5% ophth oint,erythromycin (mắt),S01AA17,f
+escitalopram oxalate,escitalopram,N06AB10,f
+esmolol,esmolol,C07AB09,f
+esomeprazole sodium,esomeprazole,A02BC05,f
+estrogens conjugated,estrogen liên hợp,G03CA57,f
+etoposide,etoposid,L01CB01,f
+ezetimibe,ezetimib,C10AX09,f
+famotidine,famotidine,A02BA03,f
+febuxostat,febuxostat,M04AA03,f
+felodipine,felodipin,C08CA02,f
+fenofibrate,fenofibrat,C10AB05,f
+fentanyl citrate,fentanyl,N01AH01,f
+fentanyl patch,fentanyl (dán),N02AB03,f
+fentanyl pca,fentanyl,N01AH01,f
+ferric gluconate,sắt truyền,B03AC,f
+ferrous gluconate,sắt II gluconat,B03AA03,f
+ferrous sulfate,sắt II sulfat,B03AA07,f
+ferrous sulfate (liquid),sắt II sulfat,B03AA07,f
+fexofenadine,fexofenadin,R06AX26,f
+filgrastim,filgrastim,L03AA02,f
+filgrastim-sndz,filgrastim,L03AA02,f
+finasteride,finasterid,G04CB01,f
+fish oil (omega 3),omega-3,C10AX06,f
+fleet enema,natri phosphat (thụt),A06AG01,f
+fleet enema (mineral oil),dầu khoáng,A06AG06,f
+fluconazole,fluconazol,J02AC01,f
+fludarabine phosphate,fludarabin,L01BB05,f
+fludrocortisone acetate,fludrocortison,H02AA02,f
+fluoxetine,fluoxetin,N06AB03,f
+fluticasone propionate 110mcg,fluticason (hít),R03BA05,f
+fluticasone propionate nasal,fluticason (mũi),R01AD08,f
+fluticasone-salmeterol diskus (100/50),salmeterol + fluticason,R03AK06,f
+fluticasone-salmeterol diskus (250/50),salmeterol + fluticason,R03AK06,f
+folic acid,acid folic,B03BB01,f
+fosaprepitant,aprepitant,A04AD12,f
+fosphenytoin,fosphenytoin,N03AB05,f
+furosemide,furosemid,C03CA01,f
+furosemide-heart failure,furosemid,C03CA01,f
+gabapentin,gabapentin,N02BF01,f
+gastroview (diatrizoate meglumine & sodium),diatrizoat,V08AA01,f
+gemfibrozil,gemfibrozil,C10AB04,f
+gentamicin,gentamicin,J01GB03,f
+gentamicin 0.3% ophth. soln,gentamicin (mắt),S01AA11,f
+glipizide,glipizide,A10BB07,f
+glipizide xl,glipizide,A10BB07,f
+glucagon,glucagon,H04AA01,f
+glucose gel,glucose,V06DC01,f
+glutamine,glutamine,A16AA03,f
+glyburide,glibenclamide,A10BB01,f
+glycerin supps,glycerol,A06AX01,f
+glycopyrrolate,glycopyrronium,A03AB02,f
+glycopyrrolate (cvicu reversal protocol),glycopyrronium,A03AB02,f
+golytely,macrogol phối hợp,A06AD65,f
+guaifenesin,guaifenesin,R05CA03,f
+guaifenesin er,guaifenesin,R05CA03,f
+guaifenesin-codeine phosphate,giảm ho + long đờm,R05FA02,f
+guaifenesin-dextromethorphan,giảm ho + long đờm,R05FA02,f
+haloperidol,haloperidol,N05AD01,f
+hemorrhoidal suppository,thuốc trĩ tại chỗ,C05AX,f
+heparin,heparin,B01AB01,f
+heparin (crrt machine priming),heparin (tráng/khoá đường truyền),B01AB01,t
+heparin (hemodialysis),heparin,B01AB01,f
+heparin (iabp),heparin,B01AB01,f
+heparin dwell (1000 units/ml),heparin (tráng/khoá đường truyền),B01AB01,t
+heparin flush (10 units/ml),heparin (tráng/khoá đường truyền),B01AB01,t
+heparin flush (100 units/ml),heparin (tráng/khoá đường truyền),B01AB01,t
+heparin flush (1000 units/ml),heparin (tráng/khoá đường truyền),B01AB01,t
+heparin sodium,heparin,B01AB01,f
+hepatitis b vaccine,vắc-xin viêm gan B,J07BC01,f
+humalog,insulin,A10A,f
+hydralazine,hydralazin,C02DB02,f
+hydrocerin,làm mềm da,D02AX,f
+hydrochlorothiazide,hydroclorothiazid,C03AA03,f
+hydrocodone-acetaminophen,hydrocodon + paracetamol,N02AJ22,f
+hydrocodone-acetaminophen (5mg-325mg),hydrocodon + paracetamol,N02AJ22,f
+hydrocodone-acetaminophen (5mg-500mg),hydrocodon + paracetamol,N02AJ22,f
+hydrocortisone,hydrocortison,H02AB09,f
+hydrocortisone (rectal) 2.5% cream,hydrocortison (trực tràng),C05AA01,f
+hydrocortisone cream 2.5%,hydrocortison (bôi),D07AA02,f
+hydrocortisone na succ.,hydrocortison,H02AB09,f
+hydromorphone,hydromorphon,N02AA03,f
+hydromorphone (dilaudid),hydromorphon,N02AA03,f
+hydromorphone-hp,hydromorphon,N02AA03,f
+hydroxychloroquine sulfate,hydroxycloroquin,P01BA02,f
+hydroxyurea,hydroxycarbamid,L01XX05,f
+hydroxyzine,hydroxyzin,N05BB01,f
+hyoscyamine,hyoscyamine,A03BA03,f
+ibrutinib,ibrutinib,L01EL01,f
+ibuprofen,ibuprofen,M01AE01,f
+ibuprofen suspension,ibuprofen,M01AE01,f
+idarubicin,idarubicin,L01DB06,f
+indomethacin,indometacin,M01AB01,f
+influenza vaccine quadrivalent,vắc-xin cúm,J07BB,f
+influenza virus vaccine,vắc-xin cúm,J07BB,f
+insulin,insulin,A10A,f
+insulin (regular) for hyperkalemia,insulin,A10A,f
+insulin glargine (cvicu protocol),insulin,A10A,f
+insulin human regular,insulin,A10A,f
+insulin pump (self administering medication),insulin,A10A,f
+insulin regular human (u-500),insulin,A10A,f
+insulin syringe u-500,"dung môi, dụng cụ",V07AB,t
+iohexol 240,iohexol,V08AB02,f
+ipratropium bromide mdi,ipratropium,R03BB01,f
+ipratropium bromide neb,ipratropium,R03BB01,f
+ipratropium-albuterol inhalation spray,salbutamol + ipratropium,R03AL02,f
+ipratropium-albuterol neb,salbutamol + ipratropium,R03AL02,f
+irbesartan,irbesartan,C09CA04,f
+iso-osmotic dextrose,glucose,B05BA03,f
+iso-osmotic sodium chloride,natri clorid,B05XA03,f
+isosorbide dinitrate,isosorbid dinitrat,C01DA08,f
+isosorbide dinitrate er,isosorbid dinitrat,C01DA08,f
+isosorbide mononitrate,isosorbid mononitrat,C01DA14,f
+isosorbide mononitrate (extended release),isosorbid mononitrat,C01DA14,f
+isotonic sodium chloride,natri clorid,B05XA03,f
+ivermectin,ivermectin,P02CF01,f
+januvia,sitagliptin,A10BH01,f
+ketamine (for intubation),ketamin,N01AX03,f
+ketorolac,ketorolac,M01AB15,f
+labetalol,labetalol,C07AG01,f
+lactated ringers,Ringer lactat / dịch cân bằng,B05BB01,f
+lactulose,lactulose,A06AD11,f
+lactulose enema,lactulose,A06AD11,f
+lamotrigine,lamotrigin,N03AX09,f
+lansoprazole oral disintegrating tab,lansoprazole,A02BC03,f
+latanoprost 0.005% ophth. soln.,latanoprost,S01EE01,f
+lenalidomide (revlimide)15mg,lenalidomid,L04AX04,f
+levalbuterol neb,levosalbutamol,R03AC02,f
+levetiracetam,levetiracetam,N03AX14,f
+levetiracetam oral solution,levetiracetam,N03AX14,f
+levofloxacin,levofloxacin,J01MA12,f
+levothyroxine sodium,levothyroxin,H03AA01,f
+lidocaine,lidocain,N01BB02,f
+lidocaine 0.5%,lidocain,N01BB02,f
+lidocaine 1%,lidocain,N01BB02,f
+lidocaine 1% (for picc/midline insertions),lidocain,N01BB02,f
+lidocaine 2%,lidocain,N01BB02,f
+lidocaine 5% patch,lidocain,N01BB02,f
+lidocaine jelly 2%,lidocain,N01BB02,f
+lidocaine jelly 2% (glydo),lidocain,N01BB02,f
+lidocaine jelly 2% (urojet),lidocain,N01BB02,f
+lidocaine viscous 2%,lidocain,N01BB02,f
+lidocaine-prilocaine,lidocain + prilocain,N01BB20,f
+linezolid,linezolid,J01XX08,f
+lisinopril,lisinopril,C09AA03,f
+loperamide,loperamide,A07DA03,f
+loratadine,loratadin,R06AX13,f
+lorazepam,lorazepam,N05BA06,f
+losartan potassium,losartan,C09CA01,f
+lr,Ringer lactat / dịch cân bằng,B05BB01,f
+maalox/diphenhydramine/lidocaine,nước súc miệng phối hợp,A01AD11,f
+maalox/lidocaine,nước súc miệng phối hợp,A01AD11,f
+magnesium citrate,magnesi citrat,A06AD19,f
+magnesium oxide,magnesi oxyd,A12CC10,f
+magnesium sulfate,magnesi sulfat,B05XA05,f
+mannitol 20%,mannitol,B05BC01,f
+meclizine,meclozin,R06AE05,f
+meperidine,pethidin,N02AB02,f
+meropenem,meropenem,J01DH02,f
+metamucil fiber singles,psyllium,A06AC01,f
+metformin (glucophage),metformin,A10BA02,f
+metformin xr (glucophage xr),metformin,A10BA02,f
+methadone,methadon,N07BC02,f
+methimazole,thiamazol,H03BB02,f
+methocarbamol,methocarbamol,M03BA03,f
+methotrexate,methotrexat,L01BA01,f
+methylnaltrexone,methylnaltrexone,A06AH01,f
+methylphenidate (ritalin),methylphenidat,N06BA04,f
+methylprednisolone,methylprednisolon,H02AB04,f
+methylprednisolone sod succ,methylprednisolon,H02AB04,f
+methylprednisolone sodium succ,methylprednisolon,H02AB04,f
+metoclopramide,metoclopramide,A03FA01,f
+metolazone,metolazon,C03BA08,f
+metoprolol succinate xl,metoprolol,C07AB02,f
+metoprolol tartrate,metoprolol,C07AB02,f
+metronidazole,metronidazol,J01XD01,f
+metronidazole (flagyl),metronidazol,J01XD01,f
+micafungin,micafungin,J02AX05,f
+miconazole 2% cream,miconazol (bôi),D01AC02,f
+miconazole nitrate vag cream 2%,miconazol (âm đạo),G01AF04,f
+miconazole powder 2%,miconazol (bôi),D01AC02,f
+midazolam,midazolam,N05CD08,f
+midodrine,midodrin,C01CA17,f
+milk of magnesia,magnesi hydroxyd,A02AA04,f
+milrinone,milrinon,C01CE02,f
+mirtazapine,mirtazapin,N06AX11,f
+mitoxantrone,mitoxantron,L01DB07,f
+morphine sr (ms contin),morphin,N02AA01,f
+morphine sulfate,morphin,N02AA01,f
+morphine sulfate (oral soln.),morphin,N02AA01,f
+morphine sulfate (oral solution) 2 mg/ml,morphin,N02AA01,f
+morphine sulfate ir,morphin,N02AA01,f
+moviprep,macrogol phối hợp,A06AD65,f
+moxifloxacin,moxifloxacin,J01MA14,f
+multivitamin iv,đa vitamin,A11BA,f
+multivitamins,đa vitamin,A11BA,f
+multivitamins w/minerals,vitamin + khoáng,A11AA,f
+mupirocin cream 2%,mupirocin (bôi),D06AX09,f
+mupirocin nasal ointment 2%,mupirocin (mũi),R01AX06,f
+mupirocin ointment 2%,mupirocin (bôi),D06AX09,f
+nadolol,nadolol,C07AA12,f
+naloxone,naloxon,V03AB15,f
+naproxen,naproxen,M01AE02,f
+neomycin sulfate,neomycin,A07AA01,f
+neomycin-polymyxin-bacitracin,neomycin phối hợp (bôi),D06AX04,f
+neostigmine,neostigmin,N07AA01,f
+neostigmine (cvicu reversal protocol),neostigmin,N07AA01,f
+nephrocaps,vitamin B + C,A11EB,f
+neutra-phos,phosphat uống,A12CX,f
+nexium,esomeprazole,A02BC05,f
+niacin,acid nicotinic,C10AD02,f
+niacin sr,acid nicotinic,C10AD02,f
+nicardipine iv,nicardipin,C08CA04,f
+nicotine patch,nicotin,N07BA01,f
+nicotine polacrilex,nicotin,N07BA01,f
+nifedipine,nifedipin,C08CA05,f
+nifedipine cr,nifedipin,C08CA05,f
+nimodipine,nimodipin,C08CA06,f
+nitrofurantoin monohyd (macrobid),nitrofurantoin,J01XE01,f
+nitroglycerin,glyceryl trinitrat,C01DA02,f
+nitroglycerin ointment 2%,glyceryl trinitrat,C01DA02,f
+nitroglycerin sl,glyceryl trinitrat,C01DA02,f
+nitroprusside sodium,nitroprussid,C02DD01,f
+norepinephrine,norepinephrin,C01CA03,f
+ns,natri clorid,B05XA03,f
+nystatin,nystatin (uống),A07AA02,f
+nystatin cream,nystatin (bôi),D01AA01,f
+nystatin oral suspension,nystatin (uống),A07AA02,f
+nystatin-triamcinolone cream,triamcinolon + kháng sinh,D07CB01,f
+octreotide acetate,octreotid,H01CB02,f
+olanzapine,olanzapin,N05AH03,f
+olanzapine (disintegrating tablet),olanzapin,N05AH03,f
+omeprazole,omeprazole,A02BC01,f
+ondansetron,ondansetron,A04AA01,f
+ondansetron odt,ondansetron,A04AA01,f
+opium tincture,opium,A07DA02,f
+orthopedic solution,"dung môi, dụng cụ",V07AB,t
+oseltamivir,oseltamivir,J05AH02,f
+oxycodone (immediate release),oxycodon,N02AA05,f
+oxycodone liquid,oxycodon,N02AA05,f
+oxycodone sr (oxycontin),oxycodon,N02AA05,f
+oxycodone--acetaminophen (5mg-325mg),oxycodon + paracetamol,N02AJ17,f
+oxycodone-acetaminophen,oxycodon + paracetamol,N02AJ17,f
+oxycodone-acetaminophen (5mg-325mg),oxycodon + paracetamol,N02AJ17,f
+oxycodone-acetaminophen elixir,oxycodon + paracetamol,N02AJ17,f
+oxymetazoline,oxymetazolin,R01AA05,f
+pamidronate,acid pamidronic,M05BA03,f
+pancrelipase 5000,men tuỵ,A09AA02,f
+pantoprazole,pantoprazole,A02BC02,f
+paroxetine,paroxetin,N06AB05,f
+perphenazine,perphenazin,N05AB03,f
+phenazopyridine,phenazopyridin,G04BX06,f
+phenobarbital,phenobarbital,N03AA02,f
+phenobarbital - icu alcohol withdrawal (initial load / rescue dose),phenobarbital,N03AA02,f
+phenobarbital - icu alcohol withdrawal (loading dose 1),phenobarbital,N03AA02,f
+phenobarbital - icu alcohol withdrawal (loading dose 2 and 3),phenobarbital,N03AA02,f
+phenobarbital alcohol withdrawal dose taper (days 2-7),phenobarbital,N03AA02,f
+phenylephrine,phenylephrin,C01CA06,f
+phenytoin,phenytoin,N03AB02,f
+phenytoin (suspension),phenytoin,N03AB02,f
+phenytoin infatab,phenytoin,N03AB02,f
+phenytoin sodium,phenytoin,N03AB02,f
+phenytoin sodium (iv),phenytoin,N03AB02,f
+phosphorus,phosphat uống,A12CX,f
+phytonadione,phytomenadion,B02BA01,f
+piperacillin-tazobactam,piperacillin + tazobactam,J01CR05,f
+plasmalyte,Ringer lactat / dịch cân bằng,B05BB01,f
+pneumococcal 23-valent polysaccharide vaccine,vắc-xin phế cầu,J07AL01,f
+pneumococcal vac polyvalent,vắc-xin phế cầu,J07AL01,f
+polyethylene glycol,macrogol,A06AD15,f
+potassium chl 20 meq / 1000 ml d5 1/2 ns,điện giải + glucose,B05BB02,f
+potassium chl 20 meq / 1000 ml d5lr,điện giải + glucose,B05BB02,f
+potassium chl 20 meq / 1000 ml d5ns,điện giải + glucose,B05BB02,f
+potassium chl 20 meq / 1000 ml ns,điện giải,B05BB01,f
+potassium chl 40 meq / 1000 ml d5 1/2 ns,điện giải + glucose,B05BB02,f
+potassium chl 40 meq / 1000 ml d5ns,điện giải + glucose,B05BB02,f
+potassium chl 40 meq / 1000 ml ns,điện giải,B05BB01,f
+potassium chloride,kali clorid,B05XA01,f
+potassium chloride (powder),kali clorid,B05XA01,f
+potassium chloride replacement (critical care and oncology),kali clorid,B05XA01,f
+potassium chloride replacement (oncology),kali clorid,B05XA01,f
+potassium phosphate,kali phosphat,B05XA06,f
+prasugrel,prasugrel,B01AC22,f
+pravastatin,pravastatin,C10AA03,f
+prazosin,prazosin,C02CA01,f
+prednisolone acetate 1% ophth. susp.,prednisolon (mắt),S01BA04,f
+prednisone,prednison,H02AB07,f
+pregabalin,pregabalin,N02BF02,f
+prismasate (b22 k4),dịch lọc máu,B05ZB,f
+prismasate (b32 k2),dịch lọc máu,B05ZB,f
+prochlorperazine,proclorperazin,N05AB04,f
+promethazine,promethazin,R06AD02,f
+propofol,propofol,N01AX10,f
+propranolol,propranolol,C07AA05,f
+propranolol la,propranolol,C07AA05,f
+protamine sulfate,protamin,V03AB14,f
+pseudoephedrine,pseudoephedrin,R01BA02,f
+psyllium,psyllium,A06AC01,f
+psyllium powder,psyllium,A06AC01,f
+psyllium wafer,psyllium,A06AC01,f
+pyridoxine,pyridoxin,A11HA02,f
+quetiapine fumarate,quetiapin,N05AH04,f
+quinidine gluconate e.r.,quinidin,C01BA01,f
+racepinephrine,epinephrin (khí dung),R03AA01,f
+raltegravir,raltegravir,J05AJ01,f
+ramelteon,ramelteon,N05CH02,f
+ramipril,ramipril,C09AA05,f
+ranitidine,ranitidine,A02BA02,f
+ranitidine (liquid),ranitidine,A02BA02,f
+rasburicase,rasburicase,V03AF07,f
+readi-cat 2 (barium sulfate 2% suspension),bari sulfat,V08BA01,f
+rifaximin,rifaximin,A07AA11,f
+riluzole,riluzol,N07XX02,f
+risperidone,risperidon,N05AX08,f
+ritonavir,ritonavir,J05AE03,f
+rivaroxaban,rivaroxaban,B01AF01,f
+rocuronium,rocuronium,M03AC09,f
+ropivacaine 0.2%,ropivacain,N01BB09,f
+rosuvastatin calcium,rosuvastatin,C10AA07,f
+ruxolitinib,ruxolitinib,L01EJ01,f
+sacubitril-valsartan (24mg-26mg),sacubitril + valsartan,C09DX04,f
+salmeterol xinafoate diskus (50 mcg),salmeterol,R03AC12,f
+sarna lotion,chống ngứa tại chỗ,D04AX,f
+scopolamine patch,scopolamine,A04AD01,f
+senna,senna,A06AB06,f
+sertraline,sertralin,N06AB06,f
+sevelamer carbonate,sevelamer,V03AE02,f
+simethicone,simethicone,A03AX13,f
+simvastatin,simvastatin,C10AA01,f
+sodium bicarbonate,natri bicarbonat,B05XA02,f
+sodium chloride,natri clorid,B05XA03,f
+sodium chloride 0.9%,natri clorid,B05XA03,f
+sodium chloride 0.9% flush,tráng đường truyền,V07AB,t
+sodium chloride 3% (hypertonic),natri clorid,B05XA03,f
+sodium chloride 3% inhalation soln,natri clorid khí dung,V07AB,t
+sodium chloride nasal,natri clorid (mũi),R01AX10,f
+sodium citrate 4%,natri citrat,B05CB02,f
+sodium fluoride 1.1% (dental gel),natri fluorid,A01AA01,f
+sodium glycerophosphate,natri glycerophosphat,B05XA14,f
+sodium phosphate,natri phosphat,B05XA09,f
+sodium polystyrene sulfonate,polystyren sulfonat,V03AE01,f
+soln,"dung môi, dụng cụ",V07AB,t
+soln.,"dung môi, dụng cụ",V07AB,t
+sotalol,sotalol,C07AA07,f
+spironolactone,spironolacton,C03DA01,f
+sterile water,"dung môi, dụng cụ",V07AB,t
+succinylcholine,suxamethonium,M03AB01,f
+sucralfate,sucralfate,A02BX02,f
+sulfameth/trimethoprim ds,sulfamethoxazol + trimethoprim,J01EE01,f
+sulfameth/trimethoprim ss,sulfamethoxazol + trimethoprim,J01EE01,f
+sulfamethoxazole-trimethoprim,sulfamethoxazol + trimethoprim,J01EE01,f
+sulfasalazine_,sulfasalazine,A07EC01,f
+sw,"dung môi, dụng cụ",V07AB,t
+syringe,"dung môi, dụng cụ",V07AB,t
+syringe (0.9% sodium chloride),tráng đường truyền,V07AB,t
+syringe (chemo),"dung môi, dụng cụ",V07AB,t
+syringe (iso-osmotic dextrose),tráng đường truyền,V07AB,t
+syringe (sw),"dung môi, dụng cụ",V07AB,t
+tacrolimus,tacrolimus,L04AD02,f
+tacrolimus suspension,tacrolimus,L04AD02,f
+tamoxifen citrate,tamoxifen,L02BA01,f
+tamsulosin,tamsulosin,G04CA02,f
+terbinafine 1% cream,terbinafin (bôi),D01AE15,f
+thiamine,thiamin,A11DA01,f
+thrombin,thrombin,B02BC06,f
+thyroid,tuyến giáp,H03AA05,f
+ticagrelor,ticagrelor,B01AC24,f
+tigecycline,tigecyclin,J01AA12,f
+timolol maleate 0.5%,timolol,S01ED01,f
+tiotropium bromide,tiotropium,R03BB04,f
+tizanidine,tizanidin,M03BX02,f
+tobramycin sulfate,tobramycin,J01GB01,f
+topiramate (topamax),topiramat,N03AX11,f
+torsemide,torasemid,C03CA04,f
+tramadol,tramadol,N02AX02,f
+tramadol (ultram),tramadol,N02AX02,f
+trazodone,trazodon,N06AX05,f
+triamcinolone acetonide 0.025% cream,triamcinolon (bôi),D07AB09,f
+triamcinolone acetonide 0.1% cream,triamcinolon (bôi),D07AB09,f
+triamcinolone acetonide 0.1% ointment,triamcinolon (bôi),D07AB09,f
+tricor,fenofibrat,C10AB05,f
+trimethoprim,trimethoprim,J01EA01,f
+tuberculin protein,tuberculin,V04CF01,f
+tucks hemorrhoidal oint 1%,thuốc trĩ tại chỗ,C05AX,f
+ursodiol,acid ursodeoxycholic,A05AA02,f
+valproic acid,acid valproic,N03AG01,f
+valsartan,valsartan,C09CA03,f
+vancomycin,vancomycin,J01XA01,f
+vancomycin enema,vancomycin (đường tiêu hoá),A07AA09,f
+vancomycin oral liquid,vancomycin (đường tiêu hoá),A07AA09,f
+vasopressin,vasopressin,H01BA01,f
+vecuronium bromide,vecuronium,M03AC03,f
+venetoclax,venetoclax,L01XX52,f
+verapamil,verapamil,C08DA01,f
+verapamil sr,verapamil,C08DA01,f
+vial,"dung môi, dụng cụ",V07AB,t
+vitamin a,retinol,A11CA01,f
+vitamin b complex,vitamin B phức hợp,A11EA,f
+vitamin b complex w/c,vitamin B + C,A11EB,f
+vitamin d,colecalciferol,A11CC05,f
+vitamin d3,colecalciferol,A11CC05,f
+vitamin e,tocopherol,A11HA03,f
+voriconazole,voriconazol,J02AC03,f
+warfarin,warfarin,B01AA03,f
+xopenex neb,levosalbutamol,R03AC02,f
+yellow cadd cassette,"dung môi, dụng cụ",V07AB,t
+zinc sulfate,kẽm sulfat,A12CB01,f
+ziprasidone hydrochloride,ziprasidon,N05AE04,f
+ziprasidone mesylate,ziprasidon,N05AE04,f
+zolpidem tartrate,zolpidem,N05CF02,f

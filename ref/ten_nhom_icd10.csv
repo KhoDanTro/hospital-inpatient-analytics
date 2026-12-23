@@ -1,0 +1,80 @@
+icd10_nhom,ten_nhom
+A04,Nhiễm khuẩn đường ruột khác
+A41,Nhiễm khuẩn huyết
+B18,Viêm gan virus mạn
+B37,Nhiễm nấm Candida
+C90,Đa u tuỷ xương
+C91,Bạch cầu dòng lympho
+C92,Bạch cầu dòng tuỷ
+D50,Thiếu máu thiếu sắt
+D62,Thiếu máu do mất máu cấp
+D63,Thiếu máu trong bệnh mạn tính
+D64,Thiếu máu khác
+D69,Giảm tiểu cầu và rối loạn xuất huyết khác
+D72,Rối loạn bạch cầu khác
+E03,Suy giáp
+E11,Đái tháo đường týp 2
+E46,Suy dinh dưỡng
+E66,Béo phì
+E78,Rối loạn lipid máu
+E86,Mất nước
+E87,Rối loạn nước điện giải và toan kiềm
+F10,Rối loạn do rượu
+F17,Rối loạn do thuốc lá
+F32,Trầm cảm
+F41,Rối loạn lo âu
+G40,Động kinh
+G47,Rối loạn giấc ngủ (gồm ngưng thở khi ngủ)
+G89,Đau mạn tính và đau do bệnh khác
+G93,Bệnh não khác
+I10,Tăng huyết áp nguyên phát
+I12,Bệnh thận do tăng huyết áp
+I21,Nhồi máu cơ tim cấp
+I25,Bệnh tim thiếu máu cục bộ mạn
+I27,Tăng áp phổi và bệnh tim do phổi khác
+I34,Bệnh van hai lá không do thấp
+I35,Bệnh van động mạch chủ không do thấp
+I48,Rung nhĩ và cuồng nhĩ
+I50,Suy tim
+I69,Di chứng bệnh mạch máu não
+I85,Giãn tĩnh mạch thực quản
+I95,Hạ huyết áp
+J18,Viêm phổi
+J44,Bệnh phổi tắc nghẽn mạn tính (COPD)
+J45,Hen phế quản
+J69,Viêm phổi hít
+J90,Tràn dịch màng phổi
+J95,Biến chứng hô hấp sau thủ thuật
+J96,Suy hô hấp
+J98,Xẹp phổi và rối loạn hô hấp khác
+K21,Trào ngược dạ dày thực quản
+K56,Tắc ruột
+K70,Bệnh gan do rượu
+K74,Xơ gan và xơ hoá gan
+K76,Bệnh gan khác (gồm tăng áp cửa)
+K85,Viêm tuỵ cấp
+L03,Viêm mô tế bào
+L89,Loét do tì đè
+L97,Loét chi dưới
+M10,Gút
+M54,Đau lưng
+M81,Loãng xương
+N17,Suy thận cấp
+N18,Bệnh thận mạn
+N39,Nhiễm khuẩn tiết niệu và rối loạn tiết niệu khác
+R13,Khó nuốt
+R18,Cổ trướng
+R33,Bí tiểu
+R65,Nhiễm khuẩn huyết nặng / sốc nhiễm khuẩn
+R74,Tăng men huyết thanh
+Z51,Chăm sóc giảm nhẹ và điều trị khác
+Z66,Yêu cầu không hồi sinh tim phổi
+Z68,Chỉ số khối cơ thể (BMI)
+Z79,Đang dùng thuốc dài hạn
+Z85,Tiền sử ung thư
+Z86,Tiền sử bệnh khác
+Z87,Tiền sử bệnh và hút thuốc
+Z91,Tiền sử không tuân thủ điều trị / yếu tố nguy cơ khác
+Z95,Có thiết bị cấy ghép tim mạch
+Z98,Tình trạng sau phẫu thuật
+Z99,Phụ thuộc máy móc (gồm lọc máu)
