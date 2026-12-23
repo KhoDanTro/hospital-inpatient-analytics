@@ -67,11 +67,11 @@ def xuat(cur, in_ra=print):
              "\t\tpartition 'Ngưỡng LACE' = calculated", "\t\t\tmode: import", "\t\t\tsource = GENERATESERIES ( 0, 19, 1 )", ""]
     for i, (nhieu, mot, bat) in enumerate(QUAN_HE, 1):
         tmdl += [f"\trelationship qh_{i:02d}", *([] if bat else ["\t\tisActive: false"]), f"\t\tfromColumn: {nhieu}", f"\t\ttoColumn: {mot}", ""]
-    (thu_muc / "mo_hinh.tmdl").write_text("\n".join(tmdl), encoding="utf-8", newline="\n")
-    dong = ",\n        ".join(f'{{ "{m}", [{m}], {dung} }}' for _, m, _, _, dung in DO_DO)
+    (thu_muc / "mo_hinh.tmdl").write_text("\n".join(tmdl), encoding="utf-8-sig", newline="\n")      # có BOM để Notepad đọc đúng tiếng Việt
+    dong = ",\n        ".join(f'( "{m}", [{m}], {dung} )' for _, m, _, _, dung in DO_DO)
     (thu_muc / "kiem_tra.dax").write_text(
         "// Chạy trong DAX query view khi chưa chọn bộ lọc nào. Cột [Khớp] phải là TRUE ở mọi dòng.\n"
         f"EVALUATE\nSELECTCOLUMNS (\n    {{\n        {dong}\n    }},\n"
         '    "Độ đo", [Value1],\n    "Power BI", [Value2],\n    "Giá trị đúng", [Value3],\n'
-        '    "Khớp", ABS ( [Value2] - [Value3] ) <= IF ( [Value3] >= 2, 0.06, 0.0001 )\n)\n', encoding="utf-8", newline="\n")
+        '    "Khớp", ABS ( [Value2] - [Value3] ) <= IF ( [Value3] >= 2, 0.06, 0.0001 )\n)\n', encoding="utf-8-sig", newline="\n")
     in_ra(f"Đã ghi vào {thu_muc}. Các bước tiếp theo: dashboard/README.md")

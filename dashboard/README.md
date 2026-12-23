@@ -15,7 +15,7 @@ Mô hình dữ liệu và độ đo có sẵn, các trang báo cáo dựng tay t
 1. Chạy `python -m etl powerbi`.
 2. Mở Power BI Desktop, tạo báo cáo trống, vào TMDL view, dán toàn bộ `mo_hinh.tmdl` rồi bấm Apply.
 3. Bấm Refresh. Nếu bị hỏi quyền riêng tư của nguồn dữ liệu, chọn Organizational hoặc Private.
-4. Vào DAX query view, dán `kiem_tra.dax` rồi chạy. Cột `Khớp` phải là TRUE ở cả 21 dòng. Có dòng FALSE thì tìm nguyên nhân trước khi vẽ.
+4. Vào DAX query view, dán `kiem_tra.dax` rồi chạy. Cột `Khớp` phải là True ở cả 21 dòng (đã thử trên Power BI Desktop ngày 23/12/2026). Có dòng False thì tìm nguyên nhân trước khi vẽ.
 5. View, Themes, Browse for themes, chọn `chu_de.json` trong thư mục này.
 
 ## Hai điểm cần hiểu trong mô hình

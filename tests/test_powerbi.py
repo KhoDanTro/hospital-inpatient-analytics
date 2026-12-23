@@ -10,7 +10,7 @@ from etl import xuat_powerbi
 
 
 @pytest.fixture(scope="module")
-def xuat(kho_that, tmp_path_factory):
+def thu_muc_xuat(kho_that, tmp_path_factory):
     goc = tmp_path_factory.mktemp("powerbi")
     shutil.copytree(xuat_powerbi.GOC / "phan_tich", goc / "phan_tich", ignore=shutil.ignore_patterns("*.ipynb", "__pycache__"))
     cu, xuat_powerbi.GOC = xuat_powerbi.GOC, goc
@@ -19,7 +19,12 @@ def xuat(kho_that, tmp_path_factory):
             xuat_powerbi.xuat(cur, in_ra=lambda *_: None)
     finally:
         xuat_powerbi.GOC = cu
-    return {t: pd.read_csv(goc / "data" / "powerbi" / f"{t}.csv") for t in BANG}
+    return goc / "data" / "powerbi"
+
+
+@pytest.fixture(scope="module")
+def xuat(thu_muc_xuat):
+    return {t: pd.read_csv(thu_muc_xuat / f"{t}.csv") for t in BANG}
 
 
 def test_gia_tri_dung_cua_tung_do_do(xuat):
@@ -40,6 +45,12 @@ def test_gia_tri_dung_cua_tung_do_do(xuat):
     assert set(tinh) == {m for _, m, _, _, _ in DO_DO}
     for _, ten, _, _, ghi_san in DO_DO:
         assert tinh[ten] == pytest.approx(ghi_san, abs=0.01 if ghi_san >= 2 else 0.0001), ten
+
+
+def test_cau_kiem_tra_dax_dung_cu_phap_bang_hang(xuat, thu_muc_xuat):
+    """DAX viết bảng nhiều cột bằng ngoặc tròn cho từng dòng. Dùng ngoặc nhọn thì Power BI báo không tìm thấy cột Value2."""
+    dax = (thu_muc_xuat / "kiem_tra.dax").read_text(encoding="utf-8-sig")
+    assert dax.count('        ( "') == len(DO_DO) and '{ "' not in dax
 
 
 def test_quan_he_mot_nhieu_hop_le(xuat):
