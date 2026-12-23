@@ -1,0 +1,18 @@
+{
+  "name": "Nội trú",
+  "dataColors": ["#1F5F99", "#C8641B", "#7D868F", "#A3BDD6", "#2F7F6F", "#B08A2E"],
+  "background": "#FFFFFF",
+  "foreground": "#2B2F33",
+  "tableAccent": "#1F5F99",
+  "good": "#2F7F6F",
+  "neutral": "#A9B1BA",
+  "bad": "#C8641B",
+  "textClasses": {
+    "title": { "fontFace": "Segoe UI Semibold", "fontSize": 13, "color": "#2B2F33" },
+    "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#2B2F33" },
+    "callout": { "fontFace": "Segoe UI Semibold", "fontSize": 26, "color": "#1F5F99" }
+  },
+  "visualStyles": {
+    "*": { "*": { "background": [{ "show": false }], "border": [{ "show": false }], "dropShadow": [{ "show": false }] } }
+  }
+}
