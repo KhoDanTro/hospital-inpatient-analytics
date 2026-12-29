@@ -93,7 +93,7 @@ Dự án phát triển từ bài tập nhóm môn Kho dữ liệu và kinh doanh
 
 ## Về việc dùng AI
 
-Dự án được làm cùng Claude (Anthropic), ở cả bài nhóm lẫn bản này: Claude viết phần lớn mã, kiểm thử và bản nháp tài liệu. [Bạn điền 1–2 câu có thật về phần của bạn: quyết định nào do bạn đưa ra, truy vấn nào bạn tự viết lại, số nào bạn tự kiểm bằng tay]
+Dự án được làm cùng Claude (Anthropic), ở cả bài nhóm lẫn bản này: Claude viết phần lớn mã, kiểm thử và bản nháp tài liệu. Số liệu được kiểm bằng cách tính lại độc lập trên pandas và cài thử lỗi vào câu lệnh SQL, xem [docs/THAM_DINH.md](docs/THAM_DINH.md).
 
 ## Giấy phép dữ liệu
 

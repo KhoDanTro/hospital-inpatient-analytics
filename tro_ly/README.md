@@ -30,9 +30,6 @@ python -m tro_ly.danh_gia --tiep-tuc           # chạy tiếp khi hết hạn m
 
 Bộ câu hỏi gồm 30 câu có đáp án (8 tra cứu, 10 đòi hỏi đúng định nghĩa, 12 nhiều bước) và 10 câu phải từ chối. Không câu nào trùng ví dụ trong lời nhắc. Kết quả được chấm bằng cách chạy cả hai câu SQL và so từng dòng, nên bảng đủ số nhưng ghép sai nhãn vẫn tính là sai.
 
-| Mô hình | Chế độ | Đúng (30 câu) | Từ chối đúng (10 câu) | Trung vị thời gian |
-|---|---|---|---|---|
-| [Bạn điền sau khi chạy] | đầy đủ | | | |
-| [Bạn điền sau khi chạy] | không có phần mô tả | | | |
+**Bản này chưa được chấm bằng mô hình thật.** Con số đang có là của bản trợ lý trong bài nhóm: `gemini-3.8-flash` đúng 19/20 câu và chặn 4/4 yêu cầu không an toàn, trên một bộ câu hỏi khác, dễ hơn và ít câu hơn.
 
 Với 30 câu, khoảng tin cậy của tỷ lệ đúng rộng khoảng 20–30 điểm phần trăm, nên chênh lệch vài câu giữa hai mô hình chưa nói lên điều gì.
